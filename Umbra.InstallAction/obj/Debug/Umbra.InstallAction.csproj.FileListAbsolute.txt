@@ -1,0 +1,6 @@
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.InstallAction\bin\Debug\Umbra.InstallAction.dll
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.InstallAction\bin\Debug\Umbra.InstallAction.pdb
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.InstallAction\obj\Debug\Umbra.InstallAction.csproj.AssemblyReference.cache
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.InstallAction\obj\Debug\Umbra.InstallAction.csproj.CoreCompileInputs.cache
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.InstallAction\obj\Debug\Umbra.InstallAction.dll
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.InstallAction\obj\Debug\Umbra.InstallAction.pdb

@@ -1,0 +1,7 @@
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.Launcher\bin\Debug\Umbra.Launcher.exe.config
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.Launcher\bin\Debug\Umbra.Launcher.exe
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.Launcher\bin\Debug\Umbra.Launcher.pdb
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.Launcher\obj\Debug\Umbra.Launcher.csproj.AssemblyReference.cache
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.Launcher\obj\Debug\Umbra.Launcher.csproj.CoreCompileInputs.cache
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.Launcher\obj\Debug\Umbra.Launcher.exe
+C:\Users\prage\OneDrive\Dokumente\Development\C#\Umbra\Umbra.Launcher\obj\Debug\Umbra.Launcher.pdb
